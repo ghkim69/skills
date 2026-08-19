@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="100%" height="100%" fill="#f5f5f5"/>
+  <!-- Title -->
+  <text x="300" y="50" text-anchor="middle" font-size="28" font-weight="bold" fill="#333" style="font-family: 'Noto Sans KR', sans-serif">     시스템 아키텍처 개요   </text>
+  <!-- Box 1: User Interface -->
+  <rect x="50" y="100" width="150" height="80" rx="10" fill="#4CAF50" stroke="#388E3C" stroke-width="2"/>
+  <text x="125" y="135" text-anchor="middle" font-size="14" fill="white" font-weight="bold" style="font-family: 'Noto Sans KR', sans-serif">사용자 인터페이스</text>
+  <text x="125" y="155" text-anchor="middle" font-size="11" fill="white" style="font-family: 'Noto Sans KR', sans-serif">웹 애플리케이션</text>
+  <!-- Box 2: API Gateway -->
+  <rect x="225" y="100" width="150" height="80" rx="10" fill="#2196F3" stroke="#1976D2" stroke-width="2"/>
+  <text x="300" y="135" text-anchor="middle" font-size="14" fill="white" font-weight="bold" style="font-family: 'Noto Sans KR', sans-serif">API 게이트웨이</text>
+  <text x="300" y="155" text-anchor="middle" font-size="11" fill="white" style="font-family: 'Noto Sans KR', sans-serif">REST 엔드포인트</text>
+  <!-- Box 3: Database -->
+  <rect x="400" y="100" width="150" height="80" rx="10" fill="#FF9800" stroke="#F57C00" stroke-width="2"/>
+  <text x="475" y="135" text-anchor="middle" font-size="14" fill="white" font-weight="bold" style="font-family: 'Noto Sans KR', sans-serif">데이터베이스</text>
+  <text x="475" y="155" text-anchor="middle" font-size="11" fill="white" style="font-family: 'Noto Sans KR', sans-serif">PostgreSQL</text>
+  <!-- Arrows -->
+  <line x1="200" y1="140" x2="225" y2="140" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="375" y1="140" x2="400" y2="140" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#666"/>
+    </marker>
+    <style type="text/css">
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap');
+    text, tspan { font-family: 'Noto Sans KR', sans-serif; }
+    </style>
+  </defs>
+  <!-- Bottom section: Features -->
+  <rect x="50" y="220" width="500" height="150" rx="10" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="300" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#333" style="font-family: 'Noto Sans KR', sans-serif">주요 기능</text>
+  <text x="80" y="285" font-size="14" fill="#555" style="font-family: 'Noto Sans KR', sans-serif">• 실시간 데이터 처리</text>
+  <text x="80" y="310" font-size="14" fill="#555" style="font-family: 'Noto Sans KR', sans-serif">• 보안 인증</text>
+  <text x="80" y="335" font-size="14" fill="#555" style="font-family: 'Noto Sans KR', sans-serif">• 확장 가능한 인프라</text>
+  <text x="320" y="285" font-size="14" fill="#555" style="font-family: 'Noto Sans KR', sans-serif">• 클라우드 네이티브 설계</text>
+  <text x="320" y="310" font-size="14" fill="#555" style="font-family: 'Noto Sans KR', sans-serif">• 고가용성</text>
+  <text x="320" y="335" font-size="14" fill="#555" style="font-family: 'Noto Sans KR', sans-serif">• 성능 모니터링</text>
+</svg>

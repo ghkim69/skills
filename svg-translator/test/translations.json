@@ -1,0 +1,16 @@
+{
+  "System Architecture Overview": "시스템 아키텍처 개요",
+  "User Interface": "사용자 인터페이스",
+  "Web Application": "웹 애플리케이션",
+  "API Gateway": "API 게이트웨이",
+  "REST Endpoints": "REST 엔드포인트",
+  "Database": "데이터베이스",
+  "PostgreSQL": "PostgreSQL",
+  "Key Features": "주요 기능",
+  "• Real-time Data Processing": "• 실시간 데이터 처리",
+  "• Secure Authentication": "• 보안 인증",
+  "• Scalable Infrastructure": "• 확장 가능한 인프라",
+  "• Cloud Native Design": "• 클라우드 네이티브 설계",
+  "• High Availability": "• 고가용성",
+  "• Performance Monitoring": "• 성능 모니터링"
+}
